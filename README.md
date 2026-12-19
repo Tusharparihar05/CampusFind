@@ -7,7 +7,7 @@ CampusFind is a beginner-friendly frontend mini-project designed to help student
 
 ## 🌐 Live Demo
 
-[Visit CampusFind]()
+[Visit CampusFind](https://tusharparihar05.github.io/CampusFind/)
 
 ## 📌 Project Overview
 
